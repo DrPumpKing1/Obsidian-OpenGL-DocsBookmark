@@ -1,0 +1,226 @@
+{
+  "main": {
+    "id": "1d9ef4431373a6c5",
+    "type": "split",
+    "children": [
+      {
+        "id": "69ad8ca76f57f58d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "862a46798dcb338c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Blending/glBlendEquation.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "glBlendEquation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6227f917b69689bd",
+    "type": "split",
+    "children": [
+      {
+        "id": "18ff2c92e7dcacac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d6d6cd072d7cef9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a399d93bb923da2a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7f37d3b11a444f72",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "4e154ca4879aa3bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "b06425c24ef51953",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b672c9b3f2b24a15",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Blending/glBlendEquation.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for glBlendEquation"
+            }
+          },
+          {
+            "id": "82042f2c793a664f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Comments/Object Creation.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Object Creation"
+            }
+          },
+          {
+            "id": "28fc410412cde801",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1db50c1e5577f0cd",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b29ac095ccbf6ac1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Comments/Object Creation.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Object Creation"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9d6d6cd072d7cef9",
+  "lastOpenFiles": [
+    "README.md",
+    "LICENSE",
+    "Blending/glBlendFunc.md",
+    "Blending/glBlendEquation.md",
+    "Stencil Test/glStencilFunc.md",
+    "Blending",
+    "Stencil Test/glStencilMask.md",
+    "Stencil Test/glStencilOp.md",
+    "Depth Test/glDepthMask.md",
+    "Stencil Test",
+    "Face Culling/glFrontFace.md",
+    "Face Culling/glCullFace.md",
+    "Depth Test/glDepthFunc.md",
+    "Face Culling",
+    "Untitled.md",
+    "Depth Test",
+    "Buffers/glBindBuffer.md",
+    "Render Buffers/glRenderbufferStorageMultisample.md",
+    "Render Buffers/glRenderbufferStorage.md",
+    "Render Buffers/glBindRenderbuffer.md",
+    "Render Buffers/glDeleteRenderbuffers.md",
+    "Render Buffers/glGenRenderbuffers.md",
+    "Render Buffers",
+    "Framebuffers/glFramebufferRenderbuffer.md",
+    "Framebuffers/glFramebufferTexture.md",
+    "Framebuffers/glGenFramebuffers.md",
+    "Framebuffers/glBlitFramebuffers.md",
+    "Framebuffers/glCheckFramebufferStatus.md",
+    "Framebuffers/glBindFramebuffer.md",
+    "Framebuffers/glDeleteFramebuffers.md",
+    "Draw Calls/glDrawElements.md",
+    "Framebuffers",
+    "Pasted image 20260215111718.png",
+    "Draw Calls/glEnable.md",
+    "GL Context",
+    "Draw Calls",
+    "Debug"
+  ]
+}
